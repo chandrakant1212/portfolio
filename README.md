@@ -1,5 +1,8 @@
 # Chandrakant Singariya — Portfolio
 
+## Live Link
+[Visit my Portfolio](https://portfoliochandrakant.vercel.app/)
+
 A modern, animated portfolio built with **React**, **Vite**, **Tailwind CSS**, and **GSAP**. Features a spiral particle animation background, liquid glass UI components, scrolling marquee text, and a dynamic hero video banner.
 
 ## Tech Stack
